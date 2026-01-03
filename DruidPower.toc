@@ -1,0 +1,10 @@
+## Interface: 11506
+## Title: DruidPower
+## Notes: Raid/Party Druid buff management (Mark of the Wild, Thorns)
+## Author: LazyLoafs
+## Version: 1.0
+## DefaultState: enabled
+## SavedVariables: DruidPowerDB
+
+Bindings.xml
+DruidPower.lua
